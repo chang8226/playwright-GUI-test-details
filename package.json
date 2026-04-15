@@ -1,0 +1,33 @@
+{
+  "name": "playwright-visual-tests",
+  "version": "1.0.0",
+  "description": "Playwright visual testing suite with POM pattern for TestsPrep Online",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:specific": "npx playwright test tests/test-skills-page.spec.ts",
+    "gen:component": "npx ts-node scripts/generate-component.ts",
+    "add:component": "npx ts-node scripts/add-component.ts",
+    "add:comp": "npx ts-node scripts/add-comp.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "visual-testing",
+    "pom",
+    "automation"
+  ],
+  "author": "QA Automation Engineer",
+  "license": "MIT"
+}
